@@ -9,3 +9,4 @@ build/
 everything-claude-code/
 _email_body.html
 latest_digest.html
+.claude/settings.local.json
